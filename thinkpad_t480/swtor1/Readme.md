@@ -1,6 +1,6 @@
 # swkotor.ini modification and installing drivers
 
-Original problem: After character creation, my screen started displaying red and yellow pixel distortions.
+**Original problem:** After character creation, my screen started displaying red and yellow pixel distortions.
 
 **Solution:** One modification in the game configuration file and installing Vulkan drivers.
 
