@@ -2,13 +2,14 @@
 
 Original problem: After character creation, my screen started displaying red and yellow pixel distortions.
 
-**Thinkap specs:**
-`OS: Athena OS
-KERNEL: 7.2
-CPU: Intel Core i5-8350U @ 1.70GHz
-GPU: Intel Mesa Intel UHD 620 (KBL GT2)
-GPU DRIVER: 4.6 Mesa 26.3.1-arch1.3
-RAM: 16 GB`
+# ThinkPad Specs
+
+**OS:** Athena OS  
+**Kernel:** 7.2  
+**CPU:** Intel Core i5-8350U @ 1.70GHz  
+**GPU:** Intel Mesa Intel UHD 620 (KBL GT2)  
+**GPU Driver:** 4.6 Mesa 26.3.1-arch1.3  
+**RAM:** 16 GB
 
 **Solution:** One modification in the game configuration file and installing Vulkan drivers.
 
